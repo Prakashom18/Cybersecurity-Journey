@@ -2,8 +2,7 @@
 
 This file documents my solutions for the first two levels of OverTheWire Bandit.
 
-## Level 0 → 1
-- **SSH login:** 
+##
 ```bash
 ssh bandit0@bandit.labs.overthewire.org -p 2220
 cat readme
