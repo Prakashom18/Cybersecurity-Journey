@@ -10,7 +10,9 @@
 
 - `cat file.txt` → view file contents
 
-- `less file.txt` → view long files, scroll with ↑ ↓
+- `less file.txt` → view short files,
+
+- `more file.txt` → view long files
 
 - `head file.txt` → show first 10 lines
 
