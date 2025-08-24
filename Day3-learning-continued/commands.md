@@ -1,4 +1,4 @@
-## Day 2 - Linux continued learning
+## Day 3 - Linux continued learning
 
 ### What I Learned Today
 
